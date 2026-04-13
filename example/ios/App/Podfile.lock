@@ -1,0 +1,35 @@
+PODS:
+  - Capacitor (7.6.1):
+    - CapacitorCordova
+  - CapacitorCordova (7.6.1)
+  - CapacitorLottieSplashscreen (0.0.1):
+    - Capacitor
+    - lottie-ios (~> 4.5)
+  - lottie-ios (4.6.0)
+
+DEPENDENCIES:
+  - "Capacitor (from `../../node_modules/@capacitor/ios`)"
+  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
+  - CapacitorLottieSplashscreen (from `../../..`)
+
+SPEC REPOS:
+  trunk:
+    - lottie-ios
+
+EXTERNAL SOURCES:
+  Capacitor:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorCordova:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorLottieSplashscreen:
+    :path: "../../.."
+
+SPEC CHECKSUMS:
+  Capacitor: 010c9f7d07a41de8c8666213e32805c4d9fbd2a4
+  CapacitorCordova: 6ab7337f25a2c9ce7a3fdc2f249c480f447853e0
+  CapacitorLottieSplashscreen: 7f242e5b3789ca2042d90929e33c06a9aa8b1cce
+  lottie-ios: 8f959969761e9c45d70353667d00af0e5b9cadb3
+
+PODFILE CHECKSUM: 4f608942d30e165584188e31e04b3ff936ce0bc5
+
+COCOAPODS: 1.16.2

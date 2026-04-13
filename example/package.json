@@ -1,0 +1,26 @@
+{
+  "name": "lottie-splashscreen-example",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "prepare:lottie": "node scripts/prepare-lottie.mjs",
+    "dev": "npm run prepare:lottie && vite",
+    "build": "npm run prepare:lottie && tsc && vite build",
+    "preview": "vite preview",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npm run build && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "capacitor-lottie-splashscreen": "file:.."
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^5.4.19"
+  }
+}

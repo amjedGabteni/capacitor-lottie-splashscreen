@@ -1,0 +1,68 @@
+{
+  "name": "capacitor-lottie-splashscreen",
+  "version": "0.0.1",
+  "description": "Capacitor plugin to render Lottie-powered splash screens on iOS and Android.",
+  "main": "dist/esm/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources",
+    "ios/Package.swift",
+    "CapacitorLottieSplashscreen.podspec",
+    "dist/",
+    "README.md"
+  ],
+  "author": "azerty",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azerty/capacitor-lottie-splashscreen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/azerty/capacitor-lottie-splashscreen/issues"
+  },
+  "homepage": "https://github.com/azerty/capacitor-lottie-splashscreen#readme",
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "lottie",
+    "splashscreen",
+    "ios",
+    "android"
+  ],
+  "scripts": {
+    "clean": "rimraf ./dist",
+    "build": "npm run clean && tsc",
+    "docgen": "docgen --api LottieSplashscreenPlugin --output-readme README.md",
+    "lint": "tsc --noEmit",
+    "fmt": "npm run prettier -- --write",
+    "prettier": "prettier \"**/*.{ts,js,json,md}\"",
+    "test": "npm run test:unit",
+    "test:unit": "echo \"No unit tests yet\""
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/docgen": "^0.3.0",
+    "@capacitor/ios": "^7.0.0",
+    "prettier": "^3.4.0",
+    "rimraf": "^6.0.1",
+    "typescript": "~5.8.2"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=7.0.0"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  }
+}

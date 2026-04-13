@@ -1,0 +1,27 @@
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+android/.gradle
+android/build
+android/local.properties
+build
+dist
+.DS_Store
+*.swp
+*.iml
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+.env
+.env.*
+
+# Example app generated output
+example/node_modules
+example/dist
+example/public
+example/android/.gradle
+example/android/local.properties
+example/android/app/build
+example/ios/App/Pods
+example/ios/App/App/public
